@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # VeloceHR — Employee Management System
 
 A full-stack, responsive Employee Management System built with React, TypeScript, Tailwind CSS, Express, and SQLite.
@@ -71,3 +72,6 @@ A full-stack, responsive Employee Management System built with React, TypeScript
    npm run build
    npm start
    ```
+=======
+# Employ-Manahement-System
+>>>>>>> 1b80885ffd8558c3bebd371bbf96f127a49a1deb
