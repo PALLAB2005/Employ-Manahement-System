@@ -1,0 +1,6 @@
+{
+  "name": "VeloceHR — Employee Management System",
+  "description": "Secure administrator dashboard and employee directory with CRUD management, department tracking, and role-protected records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
