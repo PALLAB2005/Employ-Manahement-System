@@ -3,7 +3,7 @@
 
 A full-stack, responsive Employee Management System built with React, TypeScript, Tailwind CSS, Express, and SQLite.
 
-## Features
+## Features:
 
 - **Administrator Authentication**: First-run administrator account setup (or optional `ADMIN_EMAIL` / `ADMIN_PASSWORD` environment configuration), `scrypt` password hashing with timing-safe verification, and server-validated session tokens.
 - **Employee CRUD**: Create, view, update, and delete employee records with confirmation dialogs and created/updated timestamps.
