@@ -11,7 +11,7 @@ A full-stack, responsive Employee Management System built with React, TypeScript
 - **Validation & Security**: Shared client and server input validation, unique Employee ID and email enforcement, parameterized SQL queries, and input sanitization.
 - **Responsive Dashboard**: Executive overview with total employees, total departments, total annual payroll, average compensation, recently added employees, and department headcount breakdown.
 
-## Project Structure
+## Project Structure:
 
 ```text
 ├── server.ts                  # Express API server, auth middleware, Vite/static serving
