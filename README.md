@@ -42,7 +42,7 @@ A full-stack, responsive Employee Management System built with React, TypeScript
 └── vite.config.ts
 ```
 
-## Installation & Execution
+## Installation & Execution:
 
 1. **Install dependencies**
 
